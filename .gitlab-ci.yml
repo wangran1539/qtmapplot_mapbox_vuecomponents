@@ -1,0 +1,54 @@
+cache:
+  paths:
+    - node_modules
+    - lib
+
+stages:
+  - install
+  - build
+  - deploy
+
+# 安装依赖
+install_job:
+  stage: install
+  tags:
+    - build
+  script:
+    - "chmod -R 777 /home/gitlab-runner/builds/BY4N7zW8/0/QTMapGroup/qtmapplot_mapbox_vuecomponents"
+    - "cp -r /etc/gitlab-runner/node_modules /home/gitlab-runner/builds/BY4N7zW8/0/QTMapGroup/qtmapplot_mapbox_vuecomponents"
+    - "chown -R gitlab-runner:gitlab-runner /home/gitlab-runner/builds/BY4N7zW8/0/QTMapGroup/qtmapplot_mapbox_vuecomponents/node_modules"
+    - "chmod -R +x /home/gitlab-runner/builds/BY4N7zW8/0/QTMapGroup/qtmapplot_mapbox_vuecomponents/node_modules"
+
+# 构建阶段
+build_job:
+  stage: build
+  tags:
+    - build
+  script:
+    - 'pwd'
+    - 'npm run lib'
+    - 'ls'
+  
+# 演示环境 或 其他环境部署
+deploy_app_pulish:
+  stage: deploy
+  tags:
+    - deploy
+  script:
+    - echo "演示环境部署中"
+#  when: manual
+
+# 制品库存储
+productre_pository_storage:
+  stage: deploy
+  tags:
+    - deploy
+  script:
+    - echo "服务正在构建上传制品库~"
+    - ssh qworld@192.168.3.11 "/home/qworld/www/img_build.sh"
+    - ssh qworld@192.168.3.11 "/home/qworld/www/harbor_auto_push.sh"
+#  when: manual
+
+
+
+

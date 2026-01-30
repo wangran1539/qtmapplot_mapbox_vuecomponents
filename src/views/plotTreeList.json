@@ -1,0 +1,1026 @@
+[
+  {
+    "createTime": 1663224109000,
+    "children": [
+      {
+        "createTime": 1663225645925,
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层a1-1",
+                "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+                "pid": "cae2b19656504bc7af570bb7227fd56a",
+                "createUser": "admin",
+                "id": "2adf3a6a38984069ad15e307c5555e4e",
+                "attr": null,
+                "nodeType": "group",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层a1-2",
+                "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+                "pid": "cae2b19656504bc7af570bb7227fd56a",
+                "createUser": "admin",
+                "id": "ecba439c1738463a8cfce09702266a71",
+                "attr": null,
+                "nodeType": "group",
+                "order": 2,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层a1",
+            "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+            "pid": null,
+            "createUser": "admin",
+            "id": "cae2b19656504bc7af570bb7227fd56a",
+            "attr": null,
+            "nodeType": "group",
+            "order": 1,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层a1-100",
+                "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+                "pid": "a8ea7bcbbc4c4432abe97913b81f0d1e",
+                "createUser": "admin",
+                "id": "22076f734db248449cef355ee221e6d0",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {
+                    "code": "581",
+                    "sourceUser": "admin",
+                    "name": "标号B",
+                    "pid": "97943b129f7d45c0a795d14ff1aa435f",
+                    "style": "{\"type\":\"Feature\",\"properties\":{\"coordinates\":[116.50305774045614,41.59328258143651],\"id\":\"testQTJ1\",\"type\":\"10:581\",\"text\":\"点的注记\",\"label-color\":\"red\",\"label-opacity\":1,\"label-size\":16,\"label-type\":\"Arial\",\"label-rotation\":0,\"label-offset\":[0,1],\"label-anchor\":\"center\",\"width\":50,\"height\":50,\"draggable\":false,\"color\":\"blue\",\"cls\":\"cls_1\",\"visible\":true},\"geometry\":{\"coordinates\":[116.50305774045614,41.59328258143651],\"type\":\"point\"}}",
+                    "paramInfo": null,
+                    "id": "b8b319322c64474b83d5fd32916b41d4",
+                    "attr": null,
+                    "paramId": null,
+                    "nodeType": "symbol",
+                    "order": 1,
+                    "parentId": "97943b129f7d45c0a795d14ff1aa435f",
+                    "handleList": [
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                        "key": "hide"
+                      },
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemStar0{fill:#0D5DA4;}\n      .plotTreeItemStar1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemStar2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemStar3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemStar4{fill:#FFFFFF;}\n      .plotTreeItemStar5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <g>\n        <path class=\"plotTreeItemStar5\" d=\"M44.5,29.8h-9.4L32,20.8l-3.1,9.1l-9.4,0l7.5,5.7l-2.7,9l7.8-5.3l7.8,5.3l-2.7-9L44.5,29.8z\" />\n        <path class=\"plotTreeItemStar0\" d=\"M32,12.3l4.5,13.1l0.7,2h2.1h13.2L42,35.4l-1.6,1.2l0.6,1.9l3.8,13l-11.2-7.7L32,42.8l-1.6,1.1l-11.2,7.7\n        l3.8-13l0.6-1.9L22,35.4l-10.5-8.1l13.2,0l2.1,0l0.7-1.9L32,12.3 M32,3.4l-7.3,21L3,24.5l17.2,13.2l-6.2,20.8L32,46.3l17.9,12.3\n        l-6.2-20.8L61,24.4H39.3L32,3.4L32,3.4z\" />\n      </g>\n    </svg>\n  "
+                      }
+                    ],
+                    "stateList": [
+                      "disabled"
+                    ]
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "图层a2-100",
+                "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+                "pid": "a8ea7bcbbc4c4432abe97913b81f0d1e",
+                "createUser": "admin",
+                "id": "97943b129f7d45c0a795d14ff1aa435f",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 2,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ],
+                "isExpand": true
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层a2",
+            "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+            "pid": null,
+            "createUser": "admin",
+            "id": "a8ea7bcbbc4c4432abe97913b81f0d1e",
+            "attr": null,
+            "nodeType": "group",
+            "order": 2,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ],
+            "isExpand": true
+          },
+          {
+            "children": [
+              {}
+            ],
+            "sourceUser": "admin",
+            "name": "图层a3",
+            "manageId": "7e09686ff9d9cb4489ec86989cf3024a",
+            "pid": null,
+            "createUser": "admin",
+            "id": "5ad3a669df0a4800a4c68217c7a614f0",
+            "attr": null,
+            "nodeType": "group",
+            "order": 3,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          }
+        ],
+        "name": "标绘图A",
+        "pid": "d220f9dd02d7466aba343f567296955a",
+        "createUser": "admin",
+        "id": "7e09686ff9d9cb4489ec86989cf3024a",
+        "type": 1,
+        "nodeType": "plot",
+        "order": 1,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ],
+        "isExpand": true
+      },
+      {
+        "createTime": 1663225752301,
+        "children": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {}
+                    ],
+                    "sourceUser": "admin",
+                    "name": "L2-1-1",
+                    "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+                    "pid": "e291c9a04f174294b5b17af867757441",
+                    "createUser": "admin",
+                    "id": "ac9d611f0ec74b84b7e22452820e7579",
+                    "attr": null,
+                    "nodeType": "layer",
+                    "order": 1,
+                    "handleList": [
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                        "key": "hide"
+                      },
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                      }
+                    ],
+                    "stateList": [
+                      "disabled"
+                    ]
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "L2-1",
+                "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+                "pid": "31f0e096dcd04bed92251241857c1821",
+                "createUser": "admin",
+                "id": "e291c9a04f174294b5b17af867757441",
+                "attr": null,
+                "nodeType": "group",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "L1",
+            "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+            "pid": null,
+            "createUser": "admin",
+            "id": "31f0e096dcd04bed92251241857c1821",
+            "attr": null,
+            "nodeType": "group",
+            "order": 1,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {}
+                    ],
+                    "sourceUser": "admin",
+                    "name": "L2-1-1",
+                    "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+                    "pid": "fd3f4c12c95242709b2c63c750b2404e",
+                    "createUser": "admin",
+                    "id": "dd5fbfbdf1f84ded8ab0aea4b164123b",
+                    "attr": null,
+                    "nodeType": "layer",
+                    "order": 1,
+                    "handleList": [
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                        "key": "hide"
+                      },
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                      }
+                    ],
+                    "stateList": [
+                      "disabled"
+                    ]
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "L2-1",
+                "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+                "pid": "17cab4e886244a72a37dd7dd6b605232",
+                "createUser": "admin",
+                "id": "fd3f4c12c95242709b2c63c750b2404e",
+                "attr": null,
+                "nodeType": "group",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "L2",
+            "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+            "pid": null,
+            "createUser": "admin",
+            "id": "17cab4e886244a72a37dd7dd6b605232",
+            "attr": null,
+            "nodeType": "group",
+            "order": 2,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "children": [
+              {}
+            ],
+            "sourceUser": "admin",
+            "name": "L3",
+            "manageId": "6fc0a5b224b393fb29d9798a40395a2c",
+            "pid": null,
+            "createUser": "admin",
+            "id": "c8f65541f17b44fc9e4a32e17bf5671f",
+            "attr": null,
+            "nodeType": "layer",
+            "order": 3,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          }
+        ],
+        "name": "标绘图B",
+        "pid": "d220f9dd02d7466aba343f567296955a",
+        "createUser": "admin",
+        "id": "6fc0a5b224b393fb29d9798a40395a2c",
+        "type": 1,
+        "nodeType": "plot",
+        "order": 2,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      },
+      {
+        "createTime": 1663225807122,
+        "children": [
+          {
+            "children": [
+              {}
+            ],
+            "sourceUser": "admin",
+            "name": "图层1",
+            "manageId": "580521cbad9bc8246f7f4061752addfe",
+            "pid": null,
+            "createUser": "admin",
+            "id": "137934145af341e5b652736bd954db2b",
+            "attr": null,
+            "nodeType": "layer",
+            "order": 1,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "children": [
+              {}
+            ],
+            "sourceUser": "admin",
+            "name": "图层2",
+            "manageId": "580521cbad9bc8246f7f4061752addfe",
+            "pid": null,
+            "createUser": "admin",
+            "id": "c7d523fe478e4c3c9fd987be4b3c2473",
+            "attr": null,
+            "nodeType": "layer",
+            "order": 2,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "children": [
+              {}
+            ],
+            "sourceUser": "admin",
+            "name": "图层3",
+            "manageId": "580521cbad9bc8246f7f4061752addfe",
+            "pid": null,
+            "createUser": "admin",
+            "id": "8a4053c9ab6a434b9f41061f0fda8453",
+            "attr": null,
+            "nodeType": "layer",
+            "order": 3,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          }
+        ],
+        "name": "标绘图C",
+        "pid": "d220f9dd02d7466aba343f567296955a",
+        "createUser": "admin",
+        "id": "580521cbad9bc8246f7f4061752addfe",
+        "type": 1,
+        "nodeType": "plot",
+        "order": 3,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      }
+    ],
+    "name": "我的标绘图",
+    "pid": null,
+    "createUser": null,
+    "id": "d220f9dd02d7466aba343f567296955a",
+    "type": 1,
+    "nodeType": "plot",
+    "order": 1,
+    "status": 1,
+    "handleList": [
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+        "key": "hide"
+      },
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+      }
+    ],
+    "stateList": [
+      "disabled"
+    ],
+    "isExpand": true
+  },
+  {
+    "createTime": 1663224200000,
+    "children": [
+      {
+        "createTime": 1663224265000,
+        "children": [
+          {}
+        ],
+        "name": "发起的协同标绘图",
+        "pid": "67675d150f8f4f4e8c37cebdecf109be",
+        "createUser": null,
+        "id": "b13937025dbb43f7bce83e9da7dfaef5",
+        "type": 4,
+        "nodeType": "plot",
+        "order": 1,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      },
+      {
+        "createTime": 1663224316000,
+        "children": [
+          {}
+        ],
+        "name": "参与的协同标绘图",
+        "pid": "67675d150f8f4f4e8c37cebdecf109be",
+        "createUser": null,
+        "id": "710253c150374ba087441eb275c3c8bf",
+        "type": 5,
+        "nodeType": "plot",
+        "order": 2,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      }
+    ],
+    "name": "协同标绘图",
+    "pid": null,
+    "createUser": null,
+    "id": "67675d150f8f4f4e8c37cebdecf109be",
+    "type": 2,
+    "nodeType": "plot",
+    "order": 2,
+    "status": 1,
+    "handleList": [
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+        "key": "hide"
+      },
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+      }
+    ],
+    "stateList": [
+      "disabled"
+    ]
+  },
+  {
+    "createTime": 1663224229000,
+    "children": [
+      {
+        "createTime": 1663224351000,
+        "children": [
+          {
+            "createTime": 1663301243329,
+            "children": [
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层1",
+                "manageId": "2b7d816cf56e777342bbdfa98f4dcce4",
+                "pid": null,
+                "createUser": "admin",
+                "id": "e2b29930069d4693a71b16e69e3b56b7",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层2",
+                "manageId": "2b7d816cf56e777342bbdfa98f4dcce4",
+                "pid": null,
+                "createUser": "admin",
+                "id": "be0cbc9ab44c4dbb87489cef330c585c",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 2,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "图层3",
+                "manageId": "2b7d816cf56e777342bbdfa98f4dcce4",
+                "pid": null,
+                "createUser": "admin",
+                "id": "2f36a645fe1f429d915b3943ae91983d",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 3,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              }
+            ],
+            "name": "标绘图C",
+            "pid": "e3789285554148bcb11cb9b5a10555a0",
+            "createUser": "admin",
+            "id": "2b7d816cf56e777342bbdfa98f4dcce4",
+            "type": 6,
+            "nodeType": "plot",
+            "order": 1,
+            "status": 1,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          },
+          {
+            "createTime": 1663301293754,
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {}
+                        ],
+                        "sourceUser": "admin",
+                        "name": "L2-1-1",
+                        "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                        "pid": "2be33bdbf2774a2da6a082c63a361201",
+                        "createUser": "admin",
+                        "id": "e11cc215b3d84018b979d72fcbfce0ab",
+                        "attr": null,
+                        "nodeType": "layer",
+                        "order": 1,
+                        "handleList": [
+                          {
+                            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                            "key": "hide"
+                          },
+                          {
+                            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                          }
+                        ],
+                        "stateList": [
+                          "disabled"
+                        ]
+                      }
+                    ],
+                    "sourceUser": "admin",
+                    "name": "L2-1",
+                    "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                    "pid": "ad731d85f7e34fa185174505ff3a06b5",
+                    "createUser": "admin",
+                    "id": "2be33bdbf2774a2da6a082c63a361201",
+                    "attr": null,
+                    "nodeType": "group",
+                    "order": 1,
+                    "handleList": [
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                        "key": "hide"
+                      },
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                      }
+                    ],
+                    "stateList": [
+                      "disabled"
+                    ]
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "L1",
+                "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                "pid": null,
+                "createUser": "admin",
+                "id": "ad731d85f7e34fa185174505ff3a06b5",
+                "attr": null,
+                "nodeType": "group",
+                "order": 1,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {}
+                        ],
+                        "sourceUser": "admin",
+                        "name": "L2-1-1",
+                        "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                        "pid": "c456eae69f114017800fb30842e9537b",
+                        "createUser": "admin",
+                        "id": "a597539748b443ccb2232f6a8d404dea",
+                        "attr": null,
+                        "nodeType": "layer",
+                        "order": 1,
+                        "handleList": [
+                          {
+                            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                            "key": "hide"
+                          },
+                          {
+                            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                          }
+                        ],
+                        "stateList": [
+                          "disabled"
+                        ]
+                      }
+                    ],
+                    "sourceUser": "admin",
+                    "name": "L2-1",
+                    "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                    "pid": "0d4c352650284e5f924e11465391df24",
+                    "createUser": "admin",
+                    "id": "c456eae69f114017800fb30842e9537b",
+                    "attr": null,
+                    "nodeType": "group",
+                    "order": 1,
+                    "handleList": [
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                        "key": "hide"
+                      },
+                      {
+                        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                      }
+                    ],
+                    "stateList": [
+                      "disabled"
+                    ]
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "L2",
+                "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                "pid": null,
+                "createUser": "admin",
+                "id": "0d4c352650284e5f924e11465391df24",
+                "attr": null,
+                "nodeType": "group",
+                "order": 2,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              },
+              {
+                "children": [
+                  {}
+                ],
+                "sourceUser": "admin",
+                "name": "L3",
+                "manageId": "ca141ea94368ee8691f76d7f85b4948c",
+                "pid": null,
+                "createUser": "admin",
+                "id": "d108e34024de458883a2c55f94ef7110",
+                "attr": null,
+                "nodeType": "layer",
+                "order": 3,
+                "handleList": [
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                    "key": "hide"
+                  },
+                  {
+                    "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+                  }
+                ],
+                "stateList": [
+                  "disabled"
+                ]
+              }
+            ],
+            "name": "标绘图B",
+            "pid": "e3789285554148bcb11cb9b5a10555a0",
+            "createUser": "admin",
+            "id": "ca141ea94368ee8691f76d7f85b4948c",
+            "type": 6,
+            "nodeType": "plot",
+            "order": 2,
+            "status": 1,
+            "handleList": [
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+                "key": "hide"
+              },
+              {
+                "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+              }
+            ],
+            "stateList": [
+              "disabled"
+            ]
+          }
+        ],
+        "name": "我的共享标绘图",
+        "pid": "3fc34f79c8814376ba744b9c805f6901",
+        "createUser": null,
+        "id": "e3789285554148bcb11cb9b5a10555a0",
+        "type": 6,
+        "nodeType": "plot",
+        "order": 1,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      },
+      {
+        "createTime": 1663224377000,
+        "children": [
+          {}
+        ],
+        "name": "网络共享标绘图",
+        "pid": "3fc34f79c8814376ba744b9c805f6901",
+        "createUser": null,
+        "id": "8a08323cb92f42e8baf5a7e768bf6889",
+        "type": 7,
+        "nodeType": "plot",
+        "order": 2,
+        "status": 1,
+        "handleList": [
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+            "key": "hide"
+          },
+          {
+            "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+          }
+        ],
+        "stateList": [
+          "disabled"
+        ]
+      }
+    ],
+    "name": "共享标绘图",
+    "pid": null,
+    "createUser": null,
+    "id": "3fc34f79c8814376ba744b9c805f6901",
+    "type": 3,
+    "nodeType": "plot",
+    "order": 3,
+    "status": 1,
+    "handleList": [
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n      <style type=\"text/css\">\n      .plotTreeItemHideBtn0{fill:#0D5DA4;}\n      .plotTreeItemHideBtn1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n      .plotTreeItemHideBtn2{opacity:0.3;fill:#0D5DA4;enable-background:new    ;}\n      .plotTreeItemHideBtn3{opacity:0.5;fill:#FFFFFF;}\n      .plotTreeItemHideBtn4{fill:#FFFFFF;}\n      .plotTreeItemHideBtn5{opacity:0.3;fill:#0D5DA4;}\n    </style>\n      <path class=\"plotTreeItemHideBtn0\" d=\"M32,12.1c-19.6,0-27,19.6-27,19.6s7.4,19.6,27,19.6s27-19.6,27-19.6S51.6,12.1,32,12.1z M32,48\n      C17.7,48,10.5,36.5,8.2,31.8c2.3-4.6,9.6-16.2,23.8-16.2c14.3,0,21.5,11.5,23.8,16.2C53.5,36.4,46.2,48,32,48z\" />\n    </svg>\n  ",
+        "key": "hide"
+      },
+      {
+        "svg": "\n    <svg version=\"1.1\" id=\"图层_1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\"\n    viewBox=\"0 0 64 64\" style=\"enable-background:new 0 0 64 64;\" xml:space=\"preserve\">\n    <style type=\"text/css\">\n    .plot0{fill:#0D5DA4;}\n    .plot1{fill-rule:evenodd;clip-rule:evenodd;fill:#0D5DA4;}\n    </style>\n    <path class=\"plot0\" d=\"M32.2,10.4l12.7,5.6l2.9,1.1l2.7-1.3l3.8-1.8v36.4l-6.9,3.3l-12.7-5.6l-2.9-1.1l-2.7,1.3l-10.7,5.4l-8.7-3.8V13\n    l6.2,2.7l2.9,1.1l2.7-1.3L32.2,10.4 M61,3L47.6,9.7L32,3L18.6,9.7L3,3v51.3L18.6,61L32,54.3L47.6,61L61,54.3V3L61,3L61,3L61,3z\"/>\n    <path class=\"plot1\" d=\"M6,36.7l0.8,14.1l9.8,8.2c1.8-3.1,6.1-10,11.3-13s13-7,13-7v5l12-14l-18.6,2.5l4.6,2.2c0,0-9,3.9-16.2,4.5\n    C15.4,39.9,14.1,39.8,6,36.7\"/>\n    <rect x=\"18.8\" y=\"26.9\" class=\"plot0\" width=\"3.2\" height=\"15\"/>\n    <path class=\"plot0\" d=\"M39,29.2H18.8v-11H39V29.2z\"/>\n    </svg>\n  "
+      }
+    ],
+    "stateList": [
+      "disabled"
+    ]
+  }
+]

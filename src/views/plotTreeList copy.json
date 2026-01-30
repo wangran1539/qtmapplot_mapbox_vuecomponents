@@ -1,0 +1,518 @@
+[
+  {
+    "teamUsers": null,
+    "createTime": 1661746804234,
+    "children": [
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号2",
+                "pid": 2,
+                "style": null,
+                "paramInfo": null,
+                "id": 2,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              },
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号3",
+                "pid": 2,
+                "style": null,
+                "paramInfo": null,
+                "id": 3,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              },
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号1",
+                "pid": 2,
+                "style": null,
+                "paramInfo": {
+                  "name": "F-15",
+                  "swId": null,
+                  "pid": null,
+                  "id": 8,
+                  "attr": [
+                    [
+                      "一般特征",
+                      [
+                        "机组人员",
+                        "1",
+                        "人",
+                        ""
+                      ]
+                    ],
+                    [
+                      "",
+                      []
+                    ]
+                  ],
+                  "order": 1
+                },
+                "id": 1,
+                "attr": null,
+                "paramId": 8,
+                "nodeType": "symbol",
+                "order": 1
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层3",
+            "manageId": 9,
+            "pid": 1,
+            "createUser": "admin",
+            "id": 2,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 1
+          },
+          {
+            "children": [],
+            "sourceUser": "admin",
+            "name": "图层4",
+            "manageId": 9,
+            "pid": 1,
+            "createUser": "admin",
+            "id": 3,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 2
+          },
+          {
+            "children": [],
+            "sourceUser": "admin",
+            "name": "图层5",
+            "manageId": 9,
+            "pid": 1,
+            "createUser": "admin",
+            "id": 4,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 3
+          }
+        ],
+        "sourceUser": "admin",
+        "name": "图层2",
+        "manageId": 9,
+        "pid": null,
+        "createUser": "admin",
+        "id": 1,
+        "attr": null,
+        "nodeType": "group",
+        "order": 1
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号4",
+                "pid": 6,
+                "style": null,
+                "paramInfo": null,
+                "id": 4,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              },
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号5",
+                "pid": 6,
+                "style": null,
+                "paramInfo": null,
+                "id": 5,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              },
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号6",
+                "pid": 6,
+                "style": null,
+                "paramInfo": null,
+                "id": 6,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层7",
+            "manageId": 9,
+            "pid": 5,
+            "createUser": "admin",
+            "id": 6,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 1
+          },
+          {
+            "children": [
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号7",
+                "pid": 7,
+                "style": null,
+                "paramInfo": null,
+                "id": 7,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层8",
+            "manageId": 9,
+            "pid": 5,
+            "createUser": "admin",
+            "id": 7,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 2
+          },
+          {
+            "children": [
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号8",
+                "pid": 8,
+                "style": null,
+                "paramInfo": null,
+                "id": 8,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              },
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号9",
+                "pid": 8,
+                "style": null,
+                "paramInfo": null,
+                "id": 9,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层9",
+            "manageId": 9,
+            "pid": 5,
+            "createUser": "admin",
+            "id": 8,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 3
+          },
+          {
+            "children": [
+              {
+                "code": "1001",
+                "sourceUser": "admin",
+                "name": "标号10",
+                "pid": 9,
+                "style": null,
+                "paramInfo": null,
+                "id": 10,
+                "attr": null,
+                "paramId": null,
+                "nodeType": "symbol",
+                "order": 1
+              }
+            ],
+            "sourceUser": "admin",
+            "name": "图层10",
+            "manageId": 9,
+            "pid": 5,
+            "createUser": "admin",
+            "id": 9,
+            "attr": null,
+            "nodeType": "layer",
+            "order": 4
+          }
+        ],
+        "sourceUser": "admin",
+        "name": "图层6",
+        "manageId": 9,
+        "pid": null,
+        "createUser": "admin",
+        "id": 5,
+        "attr": null,
+        "nodeType": "group",
+        "order": 2
+      }
+    ],
+    "name": "标绘图-001",
+    "pid": 2,
+    "createUser": "admin",
+    "id": 9,
+    "type": 1,
+    "teamStatus": 1,
+    "nodeType": "plot",
+    "order": 1
+  },
+  {
+    "teamUsers": null,
+    "createTime": 1661751941779,
+    "children": [],
+    "name": "标绘图-002",
+    "pid": 2,
+    "createUser": "admin",
+    "id": 11,
+    "type": 1,
+    "teamStatus": 1,
+    "nodeType": "plot",
+    "order": 2
+  },
+  {
+    "teamUsers": null,
+    "createTime": 1661751954127,
+    "children": [],
+    "name": "标绘图-003",
+    "pid": 2,
+    "createUser": "admin",
+    "id": 12,
+    "type": 1,
+    "teamStatus": 1,
+    "nodeType": "plot",
+    "order": 3
+  },
+  {
+    "teamUsers": null,
+    "createTime": 1661939907777,
+    "children": [
+      {
+        "children": [
+          {
+            "code": "1001",
+            "sourceUser": "admin",
+            "name": "标号2",
+            "pid": 2,
+            "style": null,
+            "paramInfo": null,
+            "id": 2,
+            "attr": null,
+            "paramId": null,
+            "nodeType": "symbol",
+            "order": 1,
+            "children": [
+              {
+                "children": [
+                  {
+                    "code": "1001",
+                    "sourceUser": "admin",
+                    "name": "标号2",
+                    "pid": 2,
+                    "style": null,
+                    "paramInfo": null,
+                    "id": 2,
+                    "attr": null,
+                    "paramId": null,
+                    "nodeType": "symbol",
+                    "order": 1
+                  },
+                  {
+                    "code": "1001",
+                    "sourceUser": "admin",
+                    "name": "标号3",
+                    "pid": 2,
+                    "style": null,
+                    "paramInfo": null,
+                    "id": 3,
+                    "attr": null,
+                    "paramId": null,
+                    "nodeType": "symbol",
+                    "order": 1
+                  },
+                  {
+                    "code": "1001",
+                    "sourceUser": "admin",
+                    "name": "标号1",
+                    "pid": 2,
+                    "style": null,
+                    "paramInfo": {
+                      "name": "F-15",
+                      "swId": null,
+                      "pid": null,
+                      "id": 8,
+                      "attr": [
+                        [
+                          "一般特征",
+                          [
+                            "机组人员",
+                            "1",
+                            "人",
+                            ""
+                          ]
+                        ],
+                        [
+                          "",
+                          []
+                        ]
+                      ],
+                      "order": 1
+                    },
+                    "id": 1,
+                    "attr": null,
+                    "paramId": 8,
+                    "nodeType": "symbol",
+                    "order": 1
+                  }
+                ],
+                "sourceUser": "admin",
+                "name": "图层3",
+                "manageId": 9,
+                "pid": 1,
+                "createUser": "admin",
+                "id": 2,
+                "attr": null,
+                "nodeType": "layer",
+                "order": 1
+              },
+              {
+                "children": [],
+                "sourceUser": "admin",
+                "name": "图层4",
+                "manageId": 9,
+                "pid": 1,
+                "createUser": "admin",
+                "id": 3,
+                "attr": null,
+                "nodeType": "layer",
+                "order": 2
+              },
+              {
+                "children": [],
+                "sourceUser": "admin",
+                "name": "图层5",
+                "manageId": 9,
+                "pid": 1,
+                "createUser": "admin",
+                "id": 4,
+                "attr": null,
+                "nodeType": "layer",
+                "order": 3
+              }
+            ]
+          },
+          {
+            "code": "1001",
+            "sourceUser": "admin",
+            "name": "标号3",
+            "pid": 2,
+            "style": null,
+            "paramInfo": null,
+            "id": 3,
+            "attr": null,
+            "paramId": null,
+            "nodeType": "symbol",
+            "order": 1
+          },
+          {
+            "code": "1001",
+            "sourceUser": "admin",
+            "name": "标号1",
+            "pid": 2,
+            "style": null,
+            "paramInfo": {
+              "name": "F-15",
+              "swId": null,
+              "pid": null,
+              "id": 8,
+              "attr": [
+                [
+                  "一般特征",
+                  [
+                    "机组人员",
+                    "1",
+                    "人",
+                    ""
+                  ]
+                ],
+                [
+                  "",
+                  []
+                ]
+              ],
+              "order": 1
+            },
+            "id": 1,
+            "attr": null,
+            "paramId": 8,
+            "nodeType": "symbol",
+            "order": 1
+          }
+        ],
+        "sourceUser": "admin",
+        "name": "图层3",
+        "manageId": 9,
+        "pid": 1,
+        "createUser": "admin",
+        "id": 2,
+        "attr": null,
+        "nodeType": "layer",
+        "order": 1
+      },
+      {
+        "children": [],
+        "sourceUser": "admin",
+        "name": "图层4",
+        "manageId": 9,
+        "pid": 1,
+        "createUser": "admin",
+        "id": 3,
+        "attr": null,
+        "nodeType": "layer",
+        "order": 2
+      },
+      {
+        "children": [],
+        "sourceUser": "admin",
+        "name": "图层5",
+        "manageId": 9,
+        "pid": 1,
+        "createUser": "admin",
+        "id": 4,
+        "attr": null,
+        "nodeType": "layer",
+        "order": 3
+      }
+    ],
+    "name": "admin的标绘图",
+    "pid": 2,
+    "createUser": "admin",
+    "id": 21,
+    "type": 1,
+    "teamStatus": 1,
+    "nodeType": "plot",
+    "order": 4
+  }
+]

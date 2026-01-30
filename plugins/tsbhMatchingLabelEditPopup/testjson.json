@@ -1,0 +1,764 @@
+[
+  {
+    "id": 2,
+    "pid": null,
+    "name": "我军标号",
+    "order": 1,
+    "childNode": [
+      {
+        "id": 3,
+        "pid": 2,
+        "name": "单位与人员",
+        "order": 1,
+        "childNode": [
+          {
+            "id": 4,
+            "pid": 3,
+            "name": "军兵种",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 5,
+            "pid": 3,
+            "name": "指挥机构",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 6,
+            "pid": 3,
+            "name": "级别与人员",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 7,
+        "pid": 2,
+        "name": "装备与设施",
+        "order": 2,
+        "childNode": [
+          {
+            "id": 8,
+            "pid": 7,
+            "name": "火炮",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 9,
+            "pid": 7,
+            "name": "导弹",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 10,
+            "pid": 7,
+            "name": "战斗车辆与指挥车辆",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 11,
+            "pid": 7,
+            "name": "舰、艇、船",
+            "order": 4,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 12,
+            "pid": 7,
+            "name": "航空器",
+            "order": 5,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 13,
+            "pid": 7,
+            "name": "航天器",
+            "order": 6,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 14,
+            "pid": 7,
+            "name": "侦查情报装备与设施",
+            "order": 7,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 15,
+            "pid": 7,
+            "name": "通信指挥信息系统装备与设施",
+            "order": 8,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 16,
+            "pid": 7,
+            "name": "雷达",
+            "order": 9,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 17,
+            "pid": 7,
+            "name": "电子对抗装备与设施",
+            "order": 10,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 18,
+            "pid": 7,
+            "name": "网络战装备与设施",
+            "order": 11,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 19,
+            "pid": 7,
+            "name": "工程装备与设施",
+            "order": 12,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 20,
+            "pid": 7,
+            "name": "防化装备与设施",
+            "order": 13,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 21,
+            "pid": 7,
+            "name": "后勤装备保障装备与设施",
+            "order": 14,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 22,
+            "pid": 7,
+            "name": "舆论战、心理战、法律战装备与设施",
+            "order": 15,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 23,
+        "pid": 2,
+        "name": "联合作战部与行动",
+        "order": 3,
+        "childNode": [
+          {
+            "id": 24,
+            "pid": 23,
+            "name": "诸军兵种行动、输送、侦查、警戒",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 25,
+            "pid": 23,
+            "name": "联合作战部署",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 26,
+            "pid": 23,
+            "name": "联合作战行动",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 27,
+        "pid": 2,
+        "name": "陆军作战部署的地面作战行动",
+        "order": 4,
+        "childNode": [
+          {
+            "id": 28,
+            "pid": 27,
+            "name": "地面作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 29,
+        "pid": 2,
+        "name": "海军作战部署与海上作战行动",
+        "order": 5,
+        "childNode": [
+          {
+            "id": 30,
+            "pid": 29,
+            "name": "海军作战部署与海上作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 31,
+        "pid": 2,
+        "name": "空军作战部与空军作战行动",
+        "order": 6,
+        "childNode": [
+          {
+            "id": 32,
+            "pid": 31,
+            "name": "空军作战部与空军作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 33,
+        "pid": 2,
+        "name": "第二炮兵作战部署与作战行动",
+        "order": 7,
+        "childNode": [
+          {
+            "id": 34,
+            "pid": 33,
+            "name": "第二炮兵作战部署与作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 35,
+        "pid": 2,
+        "name": "航天力量作战部署与作战行动",
+        "order": 8,
+        "childNode": [
+          {
+            "id": 36,
+            "pid": 35,
+            "name": "航天力量作战部署与作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 37,
+        "pid": 2,
+        "name": "后勤、装备保障部署与行动",
+        "order": 9,
+        "childNode": [
+          {
+            "id": 38,
+            "pid": 37,
+            "name": "后勤、装备保障部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 39,
+        "pid": 2,
+        "name": "舆论战、心理战、法律战部署与行动",
+        "order": 10,
+        "childNode": [
+          {
+            "id": 40,
+            "pid": 39,
+            "name": "舆论战、心理战、法律战部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 41,
+        "pid": 2,
+        "name": "人民防空部署与行动",
+        "order": 11,
+        "childNode": [
+          {
+            "id": 42,
+            "pid": 41,
+            "name": "人民防空部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      }
+    ],
+    "last": false,
+    "childPlot": []
+  },
+  {
+    "id": 43,
+    "pid": null,
+    "name": "北约标号",
+    "order": 1,
+    "childNode": [
+      {
+        "id": 44,
+        "pid": 43,
+        "name": "单位与人员",
+        "order": 1,
+        "childNode": [
+          {
+            "id": 45,
+            "pid": 44,
+            "name": "军兵种",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 46,
+            "pid": 44,
+            "name": "指挥机构",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 47,
+            "pid": 44,
+            "name": "级别与人员",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 48,
+        "pid": 43,
+        "name": "装备与设施",
+        "order": 2,
+        "childNode": [
+          {
+            "id": 49,
+            "pid": 48,
+            "name": "导弹",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 50,
+            "pid": 48,
+            "name": "战斗车辆与指挥车辆",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 51,
+            "pid": 48,
+            "name": "火炮",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 52,
+            "pid": 48,
+            "name": "舰、艇、船",
+            "order": 4,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 53,
+            "pid": 48,
+            "name": "航空器",
+            "order": 5,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 54,
+            "pid": 48,
+            "name": "航天器",
+            "order": 6,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 55,
+            "pid": 48,
+            "name": "侦查情报装备与设施",
+            "order": 7,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 56,
+            "pid": 48,
+            "name": "通信指挥信息系统装备与设施",
+            "order": 8,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 57,
+            "pid": 48,
+            "name": "雷达",
+            "order": 9,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 58,
+            "pid": 48,
+            "name": "电子对抗装备与设施",
+            "order": 10,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 59,
+            "pid": 48,
+            "name": "网络战装备与设施",
+            "order": 11,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 60,
+            "pid": 48,
+            "name": "工程装备与设施",
+            "order": 12,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 61,
+            "pid": 48,
+            "name": "防化装备与设施",
+            "order": 13,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 62,
+            "pid": 48,
+            "name": "后勤装备保障装备与设施",
+            "order": 14,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 63,
+            "pid": 48,
+            "name": "舆论战、心理战、法律战装备与设施",
+            "order": 15,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 64,
+        "pid": 43,
+        "name": "联合作战部与行动",
+        "order": 3,
+        "childNode": [
+          {
+            "id": 65,
+            "pid": 64,
+            "name": "诸军兵种行动、输送、侦查、警戒",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 66,
+            "pid": 64,
+            "name": "联合作战部署",
+            "order": 2,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          },
+          {
+            "id": 67,
+            "pid": 64,
+            "name": "联合作战行动",
+            "order": 3,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 68,
+        "pid": 43,
+        "name": "陆军作战部署的地面作战行动",
+        "order": 4,
+        "childNode": [
+          {
+            "id": 69,
+            "pid": 68,
+            "name": "地面作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 70,
+        "pid": 43,
+        "name": "海军作战部署与海上作战行动",
+        "order": 5,
+        "childNode": [
+          {
+            "id": 71,
+            "pid": 70,
+            "name": "海军作战部署与海上作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 72,
+        "pid": 43,
+        "name": "空军作战部与空军作战行动",
+        "order": 6,
+        "childNode": [
+          {
+            "id": 73,
+            "pid": 72,
+            "name": "空军作战部与空军作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 74,
+        "pid": 43,
+        "name": "第二炮兵作战部署与作战行动",
+        "order": 7,
+        "childNode": [
+          {
+            "id": 75,
+            "pid": 74,
+            "name": "第二炮兵作战部署与作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 76,
+        "pid": 43,
+        "name": "航天力量作战部署与作战行动",
+        "order": 8,
+        "childNode": [
+          {
+            "id": 77,
+            "pid": 76,
+            "name": "航天力量作战部署与作战行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 78,
+        "pid": 43,
+        "name": "后勤、装备保障部署与行动",
+        "order": 9,
+        "childNode": [
+          {
+            "id": 79,
+            "pid": 78,
+            "name": "后勤、装备保障部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 80,
+        "pid": 43,
+        "name": "舆论战、心理战、法律战部署与行动",
+        "order": 10,
+        "childNode": [
+          {
+            "id": 81,
+            "pid": 80,
+            "name": "舆论战、心理战、法律战部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      },
+      {
+        "id": 82,
+        "pid": 43,
+        "name": "人民防空部署与行动",
+        "order": 11,
+        "childNode": [
+          {
+            "id": 83,
+            "pid": 82,
+            "name": "人民防空部署与行动",
+            "order": 1,
+            "childNode": [],
+            "last": true,
+            "childPlot": []
+          }
+        ],
+        "last": false,
+        "childPlot": []
+      }
+    ],
+    "last": false,
+    "childPlot": []
+  }
+]

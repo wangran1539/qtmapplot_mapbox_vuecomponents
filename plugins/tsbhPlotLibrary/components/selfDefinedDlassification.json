@@ -1,0 +1,228 @@
+[
+  {
+    "id": 41,
+    "pid": 2,
+    "name": "自定分类C",
+    "type": 1,
+    "order": 1,
+    "createUser": "admin",
+    "childNode": [
+      {
+        "id": 42,
+        "pid": 41,
+        "name": "标准分类C-1",
+        "type": 1,
+        "order": 1,
+        "createUser": "admin",
+        "childNode": [],
+        "childPlot": [
+          {
+            "id": 68,
+            "pid": 42,
+            "code": "6600",
+            "order": 1,
+            "type": null,
+            "classify": "标准分类C-1",
+            "name": "登陆艇",
+            "html": "<div class='10:6600Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M8.5,35.8h19L18,1.2L8.5,35.8z M10.4,34.3l4-14.8h6.9l4,14.8H10.4z' style='fill:<color>' /></svg></div>"
+          }
+        ]
+      },
+      {
+        "id": 43,
+        "pid": 41,
+        "name": "标准分类C-2",
+        "type": 1,
+        "order": 2,
+        "createUser": "admin",
+        "childNode": [
+          {
+            "id": 44,
+            "pid": 43,
+            "name": "标准分类C-2-1",
+            "type": 1,
+            "order": 1,
+            "createUser": "admin",
+            "childNode": [],
+            "childPlot": [
+              {
+                "id": 69,
+                "pid": 44,
+                "code": "6600",
+                "order": 1,
+                "type": null,
+                "classify": "标准分类C-2-1",
+                "name": "登陆艇",
+                "html": "<div class='10:6600Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M8.5,35.8h19L18,1.2L8.5,35.8z M10.4,34.3l4-14.8h6.9l4,14.8H10.4z' style='fill:<color>' /></svg></div>"
+              },
+              {
+                "id": 70,
+                "pid": 44,
+                "code": "6600",
+                "order": 2,
+                "type": null,
+                "classify": "标准分类C-2-1",
+                "name": "登陆艇",
+                "html": "<div class='10:6600Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M8.5,35.8h19L18,1.2L8.5,35.8z M10.4,34.3l4-14.8h6.9l4,14.8H10.4z' style='fill:<color>' /></svg></div>"
+              },
+              {
+                "id": 71,
+                "pid": 44,
+                "code": "6200",
+                "order": 3,
+                "type": null,
+                "classify": "标准分类C-2-1",
+                "name": "护卫艇",
+                "html": "<div class='10:6200Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M11.3,35.7h13.5V12.6L18.1,1.3l-6.8,11.3V35.7z M23.3,13v21.1H12.8V13l5.3-8.8L23.3,13z' style='fill:<color>' /></svg></div>"
+              },
+              {
+                "id": 72,
+                "pid": 44,
+                "code": "6100",
+                "order": 4,
+                "type": null,
+                "classify": "标准分类C-2-1",
+                "name": "驱逐舰",
+                "html": "<div class='10:6100Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M17.5,1.3l-6.2,11.3v23h13.5V12.6L17.5,1.3z M22.8,12.2h-9.5l4.3-7.9L22.8,12.2z M12.8,34.2V13.7h10.5v20.5  H12.8z' style='fill:<color>' /></svg></div>"
+              }
+            ]
+          },
+          {
+            "id": 45,
+            "pid": 43,
+            "name": "标准分类C-2-2",
+            "type": 1,
+            "order": 2,
+            "createUser": "admin",
+            "childNode": [],
+            "childPlot": []
+          }
+        ],
+        "childPlot": []
+      },
+      {
+        "id": 46,
+        "pid": 41,
+        "name": "标准分类C-3",
+        "type": 1,
+        "order": 3,
+        "createUser": "admin",
+        "childNode": [],
+        "childPlot": [
+          {
+            "id": 73,
+            "pid": 46,
+            "code": "6800",
+            "order": 1,
+            "type": null,
+            "classify": "标准分类C-3",
+            "name": "勤务船",
+            "html": "<div class='10:6800Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M24.5,17.7c0-10.3-3.8-15.5-6.1-17.6l-0.5-0.5l-0.5,0.5c-2.1,2.1-5.7,7.1-5.7,17.7c0,9.1,3.6,14.8,5.8,17.3  l0.6,0.7l0.6-0.6C20.8,32.7,24.5,27.1,24.5,17.7z M13.1,17.8c0-9.4,3-14.1,4.8-16.1C20,4,23,8.8,23,17.8c0,8.1-2.9,13.1-5,15.7  C16,30.8,13.1,25.6,13.1,17.8z' style='fill:<color>' /></svg></div>"
+          },
+          {
+            "id": 74,
+            "pid": 46,
+            "code": "7100",
+            "order": 2,
+            "type": null,
+            "classify": "标准分类C-3",
+            "name": "预警机",
+            "html": "<div class='10:7100Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><path class='<%=cls%>' d='M10.6,18.6l7.1-7v12.6c-1.9,0.4-3.3,2-3.3,4c0,1.3,0.6,2.4,1.5,3.1l-1.3,2.3l1.3,0.7l1.3-2.3  c0.4,0.1,0.8,0.2,1.3,0.2s0.9-0.1,1.3-0.2l1.3,2.3l1.3-0.7l-1.3-2.3c0.9-0.7,1.5-1.9,1.5-3.1c0-2-1.4-3.7-3.3-4V11.5l7.1,7l1.1-1.1  l-8.2-8.1V2h-1.5v7.4l-8.2,8.1L10.6,18.6z M15.9,28.2c0-1.2,0.8-2.1,1.8-2.5V28l-1.1,2C16.2,29.5,15.9,28.9,15.9,28.2z M18.5,30.7  c-0.2,0-0.4,0-0.5-0.1l0.5-1l0.5,1C18.9,30.7,18.7,30.7,18.5,30.7z M21.1,28.2c0,0.7-0.3,1.3-0.7,1.8l-1.1-2v-2.3  C20.3,26,21.1,27,21.1,28.2z' style='fill:<color>' /></svg></div>"
+          },
+          {
+            "id": 75,
+            "pid": 46,
+            "code": "4900",
+            "order": 3,
+            "type": null,
+            "classify": "标准分类C-3",
+            "name": "岸舰导弹",
+            "html": "<div class='10:4900Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 36 36' style='enable-background:new 0 0 36 36;' xml:space='preserve' width='<%=width%>' height='<%=height%>'><polygon class='<%=cls%>' points='8,19.3 13.8,19.3 13.8,23.3 27,23.3 27,21.8 15.3,21.8 15.3,19.3 34,19.3 34,17.8 15.3,17.8  15.3,15.3 27,15.3 27,13.8 13.8,13.8 13.8,17.8 8,17.8 8,16.5 1.9,18.5 8,20.5 ' style='fill:<color>' /></svg></div>"
+          },
+          {
+            "id": 76,
+            "pid": 46,
+            "code": "32400",
+            "order": 4,
+            "type": null,
+            "classify": "标准分类C-3",
+            "name": "海军基地",
+            "html": "<div class='10:32400Plot' style='display:block;width:<%=width%>px;height:<%=height%>px'><svg version='1.1' id='图层_1' x='0px' y='0px' viewBox='0 0 24 24' style='enable-background:new 0 0 24 24;' xml:space='preserve' width='<%=width%>' height='<%=height%>'> <g><path class='<%=cls%>'  style='fill:<color>' d='M12.5,5C8.4,5,5,8.4,5,12.5S8.4,20,12.5,20s7.5-3.4,7.5-7.5S16.6,5,12.5,5z M12.5,19C8.9,19,6,16.1,6,12.5   S8.9,6,12.5,6S19,8.9,19,12.5C19,16.1,16.1,19,12.5,19z' /><path class='<%=cls%>'  style='fill:<color>' d='M16.3,12.9c-0.5,1.5-1.8,2.5-3.3,2.6V10h2V9h-2V7h-1v2h-2v1h2v5.4c-1.4-0.2-2.5-1.2-2.9-2.6l-1,0.3   c0.8,2.5,3.5,3.9,6,3.1c1.5-0.5,2.6-1.6,3.1-3.1L16.3,12.9z' /></g></svg></div>"
+          }
+        ]
+      },
+      {
+        "id": 47,
+        "pid": 41,
+        "name": "标准分类C-4",
+        "type": 1,
+        "order": 4,
+        "createUser": "admin",
+        "childNode": [],
+        "childPlot": []
+      },
+      {
+        "id": 48,
+        "pid": 41,
+        "name": "标准分类C-5",
+        "type": 1,
+        "order": 5,
+        "createUser": "admin",
+        "childNode": [],
+        "childPlot": [
+          {
+            "id": 77,
+            "pid": 48,
+            "code": "10031000001110000000",
+            "order": 1,
+            "type": null,
+            "classify": "标准分类C-5",
+            "name": "通信兵",
+            "html": "<div class='10:10031000001110000000' style='display:block;width:<%=width%>px;height:<%=0.6835*width%>px'><svg xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' width='<%=width%>' height='0.6835*<%=width%>' viewBox='21 46 158 108'><path d='M25,50 l150,0 0,100 -150,0 z' stroke-width='4' stroke='black' fill='<color>' fill-opacity='1'></path><path d='M25,50 100,110 100,90 175,150' stroke-width='4' stroke='black' fill='none'></path></svg></div>"
+          },
+          {
+            "id": 78,
+            "pid": 48,
+            "code": "10031500001109000000",
+            "order": 2,
+            "type": null,
+            "classify": "标准分类C-5",
+            "name": "榴弹炮",
+            "html": "<div class='10:10031500001109000000' style='display:block;width:<%=width%>px;height:<%=1.0000*width%>px'><svg xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' width='<%=width%>' height='1*<%=width%>' viewBox='36 36 128 128'><circle cx='100' cy='100' r='60' stroke-width='4' stroke='black' fill='<color>' fill-opacity='1'></circle><circle cx='100' cy='130' r='10' stroke-width='4' stroke='black' fill='none'></circle><path d='m 115,80 0,40 m -30,-40 0,40 m 15,-60 0,60' stroke-width='4' stroke='black' fill='none'></path></svg></div>"
+          },
+          {
+            "id": 79,
+            "pid": 48,
+            "code": "10031000111211000300",
+            "order": 3,
+            "type": null,
+            "classify": "标准分类C-5",
+            "name": "穿插部(分)队(标示行动方向)",
+            "html": "<div class='10:10031000111211000300' style='display:block;width:<%=width%>px;height:<%=0.9367*width%>px'><svg xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' width='<%=width%>' height='0.9367*<%=width%>' viewBox='21 6 158 148'><path d='M25,50 l150,0 0,100 -150,0 z' stroke-width='4' stroke='black' fill='<color>' fill-opacity='1'></path><path d='M25,50 L175,150 M25,150 L175,50' stroke-width='4' stroke='black' fill='black'></path><text x='100' y='77' text-anchor='middle' font-size='30' font-family='Arial' font-weight='bold' stroke-width='4' stroke='none' fill='black'>A</text><g transform='translate(0,0)' stroke-width='4' stroke='black' fill='none'><circle cx='100' cy='30' r='15'></circle><path d='M80,40L120,20'></path></g></svg></div>"
+          },
+          {
+            "id": 80,
+            "pid": 48,
+            "code": "10031000001603001221",
+            "order": 4,
+            "type": null,
+            "classify": "标准分类C-5",
+            "name": "三级机场",
+            "html": "<div class='10:10031000001603001221' style='display:block;width:<%=width%>px;height:<%=0.6835*width%>px'><svg xmlns='http://www.w3.org/2000/svg' version='1.2' baseProfile='tiny' width='<%=width%>' height='0.6835*<%=width%>' viewBox='21 46 158 108'><path d='M25,50 l150,0 0,100 -150,0 z' stroke-width='4' stroke='black' fill='<color>' fill-opacity='1'></path><path d='M100,80 l0,40 M81,90.5 l38,19 M81,109.5 l38,-19' stroke-width='4' stroke='black' fill='none'></path><circle cx='100' cy='100' r='20' stroke-width='4' stroke='black' fill='none'></circle><path d='M80,70 l40,0 M80,80 l25,-25 M100,80 l0,40 M81,90.5 l38,19 M81,109.5 l38,-19' stroke-width='4' stroke='black' fill='none'></path><circle cx='100' cy='100' r='20' stroke-width='4' stroke='black' fill='none'></circle><text x='100' y='75' text-anchor='middle' font-size='20' font-family='Arial' font-weight='bold' stroke-width='4' stroke='none' fill='black'>CONST</text><path d='M80,140 L115,120 120,140' stroke-width='4' stroke='black' fill='none'></path></svg></div>"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "pid": 41,
+        "name": "标准分类C-6",
+        "type": 1,
+        "order": 6,
+        "createUser": "admin",
+        "childNode": [],
+        "childPlot": []
+      }
+    ],
+    "childPlot": []
+  }
+]
