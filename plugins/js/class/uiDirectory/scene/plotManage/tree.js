@@ -575,11 +575,11 @@ class plotManageTree extends uiBase {
   }
 
   regionalThemeToMap ({ callbackItem, visible }) {
-    if (visible) {
-      qtPluginsManager.refs.qtRegionalThemes.$refs.qtRegionalThemesList.addRegionalThemeToMap(callbackItem.regionalId)
-    } else {
-      qtPluginsManager.refs.qtRegionalThemes.$refs.qtRegionalThemesList.removeRegionalThemeFromMap(callbackItem.regionalId)
-    }
+    // if (visible) {
+    //   qtPluginsManager.refs.qtRegionalThemes.$refs.qtRegionalThemesList.addRegionalThemeToMap(callbackItem.regionalId)
+    // } else {
+    //   qtPluginsManager.refs.qtRegionalThemes.$refs.qtRegionalThemesList.removeRegionalThemeFromMap(callbackItem.regionalId)
+    // }
   }
 
   eventThemeToMap ({ visible }) {
