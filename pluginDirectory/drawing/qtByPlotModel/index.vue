@@ -514,11 +514,11 @@ export default {
     };
   },
   mounted() {
-    getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
-      let newIcon = res.data.slice(res.data.indexOf('<svg'))
-      this.norIcon = newIcon
-      this.plotCode = this.getCode()
-    })
+    // getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
+    //   let newIcon = res.data.slice(res.data.indexOf('<svg'))
+    //   this.norIcon = newIcon
+    //   this.plotCode = this.getCode()
+    // })
   },
   methods: {
     getCode(){
@@ -538,26 +538,26 @@ export default {
     checkRadio(item) {
       if(item.value === 1){
         if(this.keyword.length === 20){
-          getPlotIconSvg(this.http, this.baseUrl, this.keyword).then(res => {
-            let newIcon = res.data.slice(res.data.indexOf('<svg'))
-            this.norIcon = newIcon
-            this.plotCode = this.keyword
-          })
+          // getPlotIconSvg(this.http, this.baseUrl, this.keyword).then(res => {
+          //   let newIcon = res.data.slice(res.data.indexOf('<svg'))
+          //   this.norIcon = newIcon
+          //   this.plotCode = this.keyword
+          // })
         }
       }else{
-        getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
-        let newIcon = res.data.slice(res.data.indexOf('<svg'))
-        this.norIcon = newIcon
-        this.plotCode = this.getCode()
-      })
+      //   getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
+      //   let newIcon = res.data.slice(res.data.indexOf('<svg'))
+      //   this.norIcon = newIcon
+      //   this.plotCode = this.getCode()
+      // })
       }
     },
     selectChange(val){
-      getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
-        let newIcon = res.data.slice(res.data.indexOf('<svg'))
-        this.norIcon = newIcon
-        this.plotCode = this.getCode()
-      })
+      // getPlotIconSvg(this.http, this.baseUrl, this.getCode()).then(res => {
+      //   let newIcon = res.data.slice(res.data.indexOf('<svg'))
+      //   this.norIcon = newIcon
+      //   this.plotCode = this.getCode()
+      // })
     },
     handelSave(){
       let strIcon = JSON.stringify("'"+ this.norIcon +"'")
@@ -591,11 +591,11 @@ export default {
     inputChange(val){
       this.keyword = val
       if(this.keyword.length === 20){
-        getPlotIconSvg(this.http, this.baseUrl, this.keyword).then(res => {
-          let newIcon = res.data.slice(res.data.indexOf('<svg'))
-          this.norIcon = newIcon
-          this.plotCode = this.keyword
-        })
+        // getPlotIconSvg(this.http, this.baseUrl, this.keyword).then(res => {
+        //   let newIcon = res.data.slice(res.data.indexOf('<svg'))
+        //   this.norIcon = newIcon
+        //   this.plotCode = this.keyword
+        // })
       }
     },
     nameChange(val){
