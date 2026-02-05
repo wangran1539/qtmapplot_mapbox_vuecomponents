@@ -103,7 +103,7 @@ export default {
         },
         switchChange(tag,item) {
            this.startOrStop()
-            let wsUrl="ws://192.168.3.55:9990/qtdistribution?subscribeType="
+            let wsUrl="ws://192.168.3.217:9990/qtdistribution?subscribeType="
             if(tag){
                 this.warnIdList.push(item.id)
             }else{
