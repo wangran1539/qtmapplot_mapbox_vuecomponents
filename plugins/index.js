@@ -136,6 +136,7 @@ import qtModelAttriubte from './qtModelAttriubte/index.vue'
 import qtModelAttriubteModelStyleModelConfig from './qtModelAttriubte/modelStyle.vue'
 import qtGraphEditor from './qtGraphEditor/index.vue'  // 曲线编辑器
 import qtMapToolBar from '@pd/popupbox/qtMapToolBar'
+import qtMapChange from '@pd/popupbox/qtMapToolBar/qtMapChange.vue' //地图切换组件
 import qtSceneManagement from '@pd/setting/qtSceneManagements' // 场景管理
 import qtSceneManagements from '@pd/setting/qtSceneManagements/index.vue'//新场景管理
 import qtApplicationManagement from './qtApplicationManagement/index.vue' // 应用管理
@@ -358,6 +359,7 @@ const components = [
     qtEventThemes,
     qtEventWall,
     qtMapToolBar,
+    qtMapChange,
     qtSceneManagement,
     qtApplicationManagement,
     qtSceneManagements,
