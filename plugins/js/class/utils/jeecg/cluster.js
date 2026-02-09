@@ -96,11 +96,13 @@ class clusterChildrenUtil extends utilsBase{
             let itemList = []
             const linkClassInfo = JSON.parse(item.link_class_info)
             if(linkClassInfo.type === 'jeecg'){
-                const itemRes = await this.P.postData(linkClassInfo.data)
-                itemList = itemRes.data.result.records || []
+                // const itemRes = await this.P.postData(linkClassInfo.data)
+                // itemList = itemRes.data.result.records || []
+                itemList = []
             }else{
-                const itemRes = await this.R[linkClassInfo.type](linkClassInfo.url,linkClassInfo.param)
-                itemList = itemRes.data.data || []
+                // const itemRes = await this.R[linkClassInfo.type](linkClassInfo.url,linkClassInfo.param)
+                // itemList = itemRes.data.data || []
+                itemList = []
             }
             const pidKey = linkClassInfo.pidKey || 'pid'
             this.U.eachTreeData({
