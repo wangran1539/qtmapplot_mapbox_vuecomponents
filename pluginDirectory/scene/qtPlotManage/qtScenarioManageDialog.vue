@@ -127,7 +127,7 @@ export default {
       this.dialogFlag = "addScenario";
       //新建态势场景打开后，自动获取输入框焦点
       this.$nextTick(()=>{
-       document.querySelector('input') && document.querySelector('input').focus()
+       document.querySelector('qtTextInputContent') && document.querySelector('qtTextInputContent').focus()
       })
       this.getScenarioClassifyList();
     },
