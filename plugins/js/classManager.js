@@ -26,6 +26,7 @@ import { plotLibraryDraw } from '@ud/drawing/plotLibraryDraw/plotLibraryDraw.js'
 import { eventTopic } from '@ud/sysTheme/eventTopic/eventTopic.js'
 import { monitoringSituation } from '@ud/monitorSituation/monitoringSituation/monitoringSituation.js'
 import { qtSceneBroadcasting } from '@ud/animation/qtSceneBroadcasting/qtSceneBroadcasting.js'
+import { aggregationEdit } from '@ud/setting/aggregation/aggregation.js'
 
 class QPClassManager{
     constructor({ parent, MAPSDK, REQUEST, URLCONFIG, C3D}){
@@ -36,7 +37,7 @@ class QPClassManager{
             toolbar,plotManage, animationEditPlay, replayEdit, plotControlTool, mapAdmin, SceneManagement,countryColorAdmin,
             mapViewAdmin, mapLevel, plotAttribute ,countryManagement, imageAndVideoPrint, eventTopic,
             regionalTheme,qtGeneralScenario,regionManage,monitorWarning,statisticalChartThemes,battlefieldEnvironment,
-            cluster,monitor,warData,plotLibraryDraw, monitoringSituation,qtSceneBroadcasting
+            cluster,monitor,warData,plotLibraryDraw, monitoringSituation,qtSceneBroadcasting,aggregationEdit
         }
         this.instancesMap = {}
         this.init()
