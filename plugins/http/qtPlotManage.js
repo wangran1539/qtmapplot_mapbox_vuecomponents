@@ -2,7 +2,8 @@ import { eachTreeData } from '../utils'
 
 // 获取本用户所有标绘图的根节点
 export function nodeListForRoot(http, baseUrl) {
-    return http.get(baseUrl.baseUrl + 'node/listForRoot')
+    return http.get(baseUrl.baseUrl + 'nodeGroup/listForRootGroup')
+    // return http.get(baseUrl.baseUrl + 'node/listForRoot')
 }
 
 // 获取标绘图管理基础树结构列表

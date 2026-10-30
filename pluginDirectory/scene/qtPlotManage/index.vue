@@ -102,7 +102,7 @@ import qtPlotManageDialog from './qtPlotManageDialog.vue'
 import { findPlotTreeDataItem } from '@p/utils'
 import pluginsManager from '@p/js/manager'
 import qtBhShare from  "@p/qtBhShare"
-import {nodeAdmin} from '@p/http/qtPlotMapManagement'
+import {nodeAdmin, nodeMyPlotGroupId} from '@p/http/qtPlotMapManagement'
 import animationPlay from '@pd/animation/qtPlotAnimationEditPlay/components/animationPlay.vue'
 import { addScenarioSave } from "@p/http/qtPlotManage.js";
 import qtLayerOrderDialog from './qtLayerOrderDialog.vue'
@@ -231,15 +231,27 @@ export default {
             }
         },
          //标绘图的协同或共享
-        showSynergiaOrShareLayerDialog(type,mapId){
+        async showSynergiaOrShareLayerDialog(type,mapId){
             this.dialogFlag = type;
             if(type=='synergiaLayer')
             this.checkInfo.type = "synergiaLayer"
             else this.checkInfo.type = "share"
             this.checkMapId=mapId  //选中标绘图id
-            nodeAdmin(this.http).then(res=>{
-                this.treeMap=res.data.rows
-            })
+            if (this.checkInfo.type == "synergiaLayer") {
+                // 协同：传当前登录用户 id
+                await this.PM.JU.initCompleted()
+                const res = await nodeMyPlotGroupId(this.http, this.PM.JU.userInfo.userId)
+                // res.data 是 axios 包装的服务器返回体，数组在 res.data.data
+                this.treeMap = (res.data.data || []).map(item => ({
+                    userId: item.plotGroupId,
+                    nickName: item.plotGroupName,
+                }))
+            } else {
+                // 共享
+                nodeAdmin(this.http).then(res=>{
+                    this.treeMap = res.data.rows
+                })
+            }
             if (this.checkInfo.type == "synergiaLayer") {
                 this.PM.H.getCollaborationedUserIds(this.checkMapId).then((res) => {
                         this.checkedList = res.data.result;

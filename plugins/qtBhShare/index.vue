@@ -36,7 +36,7 @@
 <script>
 import pluginsManager from "@p/js/manager";
 import * as modelManagerApi from "../http/qtModelManagerApi";
-import { nodeToShare } from "../http/qtPlotMapManagement";
+import { nodeToShare, nodeToShareGroup } from "../http/qtPlotMapManagement";
 import qtShareTree from "../qtShareTree/index.vue";
 export default {
     props:{
@@ -124,7 +124,9 @@ export default {
                 writeIds: writeIds,
                 nodeId: this.checkMapId,
             };
-            nodeToShare(this.http,this.baseUrl,parmas).then((res) => {
+            // 共享走老接口，协同走新的按组接口
+            const api = this.checkInfo.type == "share" ? nodeToShare : nodeToShareGroup
+            api(this.http,this.baseUrl,parmas).then((res) => {
                 if (res && res.data.code == 200) {
                     this.$message({ message: "分享成功", type: "success" });
                     qtPluginsManager.refs.qtSceneManagements.getPlotList();

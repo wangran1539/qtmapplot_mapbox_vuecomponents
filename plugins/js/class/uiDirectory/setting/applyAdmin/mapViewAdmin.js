@@ -240,7 +240,7 @@ class mapViewAdmin extends uiBase {
 
     //恢复标绘参数
     getPlotConfigSetting(userConfigList){
-      if(userConfigList.situationPlottingSetting.lineFill){
+      if(userConfigList.situationPlottingSetting && userConfigList.situationPlottingSetting.lineFill){
         userConfigList.lineFill = {...userConfigList.situationPlottingSetting.lineFill}
         userConfigList.point = {...userConfigList.situationPlottingSetting.point}
       }else{

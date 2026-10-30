@@ -50,7 +50,7 @@
 import svgConfig from "@p/svgConfig";
 import qtTree from "./../qtScenarioPlanManagement/components/qtTree.vue";
 import { nodeListForRoot, deleteNode, deleteShare } from"../http/qtPlotManage.js"
-import { nodeCopyAs, nodeExpData,nodeBackupData, nodeImpData,nodeAdmin,nodeRestoreData } from '../http/qtPlotMapManagement'
+import { nodeCopyAs, nodeExpData,nodeBackupData, nodeImpData,nodeAdmin,nodeMyPlotGroupId,nodeRestoreData } from '../http/qtPlotMapManagement'
 import qtBhShare from  "../../plugins/qtBhShare"
 import { eachTreeDataAndSet } from '../utils'
 import pluginsManager from "@p/js/manager";
@@ -219,6 +219,17 @@ export default {
       })
       fileInput.click()
     },
+    // 获取当前登录用户所在的协同组（需要传入登录用户 id）
+    async getCollaborationUserList(){
+      const JU = qtPluginsManager.QP.JU
+      await JU.initCompleted()
+      const res = await nodeMyPlotGroupId(this.http, JU.userInfo.userId)
+      // res.data 是 axios 包装的服务器返回体，数组在 res.data.data
+      this.treeMap = (res.data.data || []).map(item => ({
+        userId: item.plotGroupId,
+        nickName: item.plotGroupName,
+      }))
+    },
     async contextMenuItemClick(item, contextMenu) {
       switch (item.name) {
         case "打开":
@@ -251,9 +262,7 @@ export default {
           this.headerText="协同" //标题
           this.checkType=2  //类型
           this.checkMapId=contextMenu.item.id  //选中标绘图id
-          nodeAdmin(this.http).then(res=>{
-            this.treeMap=res.data.rows
-          })
+          this.getCollaborationUserList()
           break;
         case "导出":
           nodeBackupData(this.http,this.baseUrl,[contextMenu.item.id]).then(res=>{
