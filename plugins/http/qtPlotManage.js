@@ -196,7 +196,13 @@ export function exportScenario(http, baseUrl, data) {
     // return http.post(baseUrl.baseUrl + 'tsScenesScenario/exportScenario', data)
     const elink = document.createElement("a");
       elink.style.display = "none";
-      elink.href = process.env.VUE_APP_BASE_API+baseUrl.baseUrl+'tsScenesScenario/exportScenarioZip?scenarioId='+data.id;
+      // baseUrl 即创建时传入的 URLCONFIG（宿主 configUrl 对象），exportUrl 从这里取
+      // 拼接结果是相对路径时补上根斜杠，避免部署在子路径（如 /hy/）下被解析成相对当前路由
+      let prefix = (baseUrl.exportUrl || '') + (baseUrl.baseUrl || '');
+      if (!/^https?:\/\//.test(prefix) && !prefix.startsWith('/')) {
+        prefix = '/' + prefix;
+      }
+      elink.href = prefix + 'tsScenesScenario/exportScenarioZip?scenarioId='+data.id;
       document.body.appendChild(elink);
       elink.click();
       document.body.removeChild(elink);

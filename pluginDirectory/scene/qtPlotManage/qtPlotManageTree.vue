@@ -65,12 +65,14 @@ export default {
     },
     created() {
         pluginsManager.add(this);
-        qtPluginsManager.addSocket(this.baseUrl.wsUrl);
-        qtPluginsManager.addRealTimePlotSocket(this.baseUrl.rtpUrl);
+        // 先注册订阅：socket 初始化失败不能阻断后续事件监听
         this.PM.on('treeDataChange',e=>{ this.treeData = e; this.refreshViewTreeData() })
         this.PM.on('controlsChange',e=>{
-            const copyE = JSON.parse(JSON.stringify(e))
-            if(this.controls.expandIds.join('') !== copyE.expandIds.join('')){
+            const copyE = JSON.parse(JSON.stringify(e || {}))
+            copyE.expandIds = copyE.expandIds || []
+            copyE.lockIds = copyE.lockIds || []
+            copyE.treeNodeShowIds = copyE.treeNodeShowIds || []
+            if((this.controls.expandIds || []).join('') !== copyE.expandIds.join('')){
                 this.controls = copyE
                 this.refreshViewTreeData()
             }else{
@@ -81,7 +83,15 @@ export default {
         this.PM.on('treeNodeSelectIdsChange',e=>{ this.qtPlotManageTreeSelectIds = e })
         this.PM.on('shareMapChange',e=>{ this.shareMap = e})
         this.PM.on('treeDataMapChange',e=>{ this.treeDataMap = e })
+        // PM 的数据只靠事件推送，若 emit 早于组件创建，事件会永久丢失，这里主动同步一次
+        this.syncPMState()
         this.$bus.$on('scenesAddPlotTree',this.scenesAddPlotTree)
+        try {
+            qtPluginsManager.addSocket(this.baseUrl.wsUrl);
+            qtPluginsManager.addRealTimePlotSocket(this.baseUrl.rtpUrl);
+        } catch (e) {
+            console.warn('[qtPlotManageTree] socket 初始化失败', e)
+        }
     },
     beforeDestroy() {
         pluginsManager.remove(this);
@@ -93,6 +103,28 @@ export default {
         },
     },
     methods: {
+        // PM 的状态只靠事件推送，emit 早于组件创建时事件会丢失，主动拉取一次保证初始渲染
+        syncPMState(){
+            const PM = this.PM
+            if(!PM) return
+            const c = PM.controls || {}
+            this.controls = {
+                expandIds: c.expandIds || [],
+                lockIds: c.lockIds || [],
+                treeNodeShowIds: c.treeNodeShowIds || [],
+                realTimeId: c.realTimeId || ""
+            }
+            this.activateThematicMapId = PM.activateThematicMapId || null
+            this.qtPlotManageTreeSelectIds = PM.treeNodeSelectIds || []
+            if(PM.PMT){
+                this.shareMap = PM.PMT.shareMap || {}
+                this.treeDataMap = PM.PMT.treeDataMap || {}
+            }
+            if(PM.treeData && PM.treeData.length){
+                this.treeData = PM.treeData
+            }
+            this.refreshViewTreeData()
+        },
         treeChangeShow(...param){
             console.warn('treeChangeShow函数已弃用',param)
         },
@@ -125,11 +157,12 @@ export default {
         },
         async refreshViewTreeData(){
             const that = this
+            const expandIds = (that.controls && that.controls.expandIds) || []
             let showIds = []
             let allLength = 0
             function eachTreeData(list){
-                list.forEach(item=>{
-                    if( item.treeRootFlag || that.controls.expandIds.includes(item.pid)){
+                (list || []).forEach(item=>{
+                    if( item.treeRootFlag || expandIds.includes(item.pid)){
                         allLength += 1
                         const index = allLength - 1
                         if(index >= that.startIndex && index <= (that.startIndex + that.showLength)){
@@ -139,7 +172,7 @@ export default {
                             showIds.push(item.id)
                         }
                     }
-                    if(item.children && item.children.length && that.controls.expandIds.includes(item.id))eachTreeData(item.children)
+                    if(item.children && item.children.length && expandIds.includes(item.id))eachTreeData(item.children)
                 })
             }
             eachTreeData(this.treeData)
@@ -291,6 +324,7 @@ export default {
 
         addTreeNodeToSocket() {
             let plotTreeData = this.treeData.filter((d) => d.type === 2000);
+            if (!plotTreeData.length) return;
             const children = plotTreeData[0].children;
             if (plotTreeData.length > 0 && children && children.length) {
                 for (const d of children) {

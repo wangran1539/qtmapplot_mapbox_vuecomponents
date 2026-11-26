@@ -1,20 +1,20 @@
 const chartTypes = {
     "ZZT": {
-        label: "柱状图", code: "ZZT",type:"bar",
+        label: "柱状图表", code: "ZZT",type:"bar",
         children: {
-            ZZTCZ: { label: "簇状柱形图", code: "ZZTCZ",icon:"bar1" },
+            ZZTCZ: { label: "柱状图", code: "ZZTCZ",icon:"bar1" },
         }
     },
     "BZT": {
-        label: "饼图", code: "BZT",type:"pie",
+        label: "饼状图表", code: "BZT",type:"pie",
         children: {
-            BZT: { label: "饼图", code: "BZT" ,icon:"pie1"},
+            BZT: { label: "饼状图", code: "BZT" ,icon:"pie1"},
         }
     },
     "ZXT": {
-        label: "折线图", code: "ZXT",type:"line",
+        label: "线状图表", code: "ZXT",type:"line",
         children: {
-            ZXT: { label: "折线图", code: "ZXT",icon:"line1" },
+            ZXT: { label: "线状图", code: "ZXT",icon:"line1" },
         }
     },
     "LDT": {
@@ -31,9 +31,9 @@ const chartTypes = {
         }
     },
     "SDT": {
-        label: "散点图", code: "SDT",type:"scatter",
+        label: "点状图表", code: "SDT",type:"scatter",
         children: {
-            SDT: { label: "散点图", code: "SDT",icon:"scatter1" },
+            SDT: { label: "点状图", code: "SDT",icon:"scatter1" },
         }
     },
     "QPT": {
