@@ -60,6 +60,10 @@ export default {
         this.CD.on('getMappingGeographyData',e =>{
             this.treeData = e
         })
+        // 事件是纯推送无重放，emit 早于本组件创建时会永久丢失，这里主动同步一次当前状态
+        if(this.CD.mappingGeographyTreeData && this.CD.mappingGeographyTreeData.length){
+            this.treeData = this.CD.mappingGeographyTreeData
+        }
         this.CD.on('getTreeChildrenData',e =>{
             this.treeData = e
             setTimeout(() => {
@@ -72,6 +76,9 @@ export default {
                 this.treeParam.checkIds.push(item)
             })
         })
+        if(this.CD.checkIdList && this.CD.checkIdList.length){
+            this.treeParam.checkIds = [...this.CD.checkIdList]
+        }
     },
     methods: {
         async treeEvent({ type, val }){
