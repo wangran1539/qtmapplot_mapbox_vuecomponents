@@ -95,14 +95,18 @@ class clusterChildrenUtil extends utilsBase{
             const item = linkClassList[i]
             let itemList = []
             const linkClassInfo = JSON.parse(item.link_class_info)
-            if(linkClassInfo.type === 'jeecg'){
-                // const itemRes = await this.P.postData(linkClassInfo.data)
-                // itemList = itemRes.data.result.records || []
-                itemList = []
-            }else{
-                // const itemRes = await this.R[linkClassInfo.type](linkClassInfo.url,linkClassInfo.param)
-                // itemList = itemRes.data.data || []
-                itemList = []
+            try {
+                if(linkClassInfo.type === 'jeecg'){
+                    const itemRes = await this.P.postData(linkClassInfo.data)
+                    itemList = itemRes?.data?.result?.records || []
+                }else{
+                    const itemRes = await this.R[linkClassInfo.type](linkClassInfo.url,linkClassInfo.param)
+                    itemList = itemRes?.data?.data || []
+                }
+                console.log(itemList,'itemList')
+            } catch (e) {
+                // 外链接口失败只影响该分类的子数据，不能阻断整棵聚合分类树
+                console.warn('[cluster] 外链分类数据拉取失败', item.id, linkClassInfo.url, e)
             }
             const pidKey = linkClassInfo.pidKey || 'pid'
             this.U.eachTreeData({

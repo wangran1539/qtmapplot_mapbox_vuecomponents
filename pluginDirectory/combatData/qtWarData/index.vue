@@ -92,6 +92,17 @@ export default {
             this.treeParam.checkIds = this.WD.JU.scene.getBindListBySource('warData').map(v=>v.bind_id)
         })
         this.WD.on('classTreeDataChange',e=>{
+            this.applyClassTreeData(e)
+        })
+        // 事件是纯推送无重放，emit 早于本组件创建时会永久丢失，主动同步一次当前状态
+        this.syncWDState()
+        this.WD.on('isShowStyleConfigChange',e=>{
+            this.isShowStyleConfig = e
+        })
+    },
+    methods: {
+        applyClassTreeData(e){
+            if(!e || !e.children) return
             let dataTypeSelect = []
             let valueListDict = {}
             e.children.forEach(v=>{
@@ -100,13 +111,20 @@ export default {
             })
             this.valueListDict = valueListDict
             this.dataTypeSelect = dataTypeSelect
-            this.dataType = dataTypeSelect[0].value
-        })
-        this.WD.on('isShowStyleConfigChange',e=>{
-            this.isShowStyleConfig = e
-        })
-    },
-    methods: {
+            if(dataTypeSelect.length){
+                this.dataType = dataTypeSelect[0].value
+            }
+        },
+        syncWDState(){
+            const WD = this.WD
+            if(!WD) return
+            this.applyClassTreeData(WD.classTreeData)
+            this.isShowStyleConfig = Boolean(WD.isShowStyleConfig)
+            const scene = WD.JU && WD.JU.scene
+            if(scene && scene.bindSourceDict && scene.bindSourceDict.warData && scene.sceneUserInfoMap){
+                this.treeParam.checkIds = scene.getBindListBySource('warData').map(v=>v.bind_id)
+            }
+        },
         openStyleConfig(){
             this.selectClass = this.dataTypeSelect.find(v=>v.value === this.dataType)
             this.WD.openStyleConfig(this.selectClass)
