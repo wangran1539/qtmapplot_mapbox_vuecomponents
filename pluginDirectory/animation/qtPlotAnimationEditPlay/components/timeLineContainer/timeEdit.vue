@@ -125,8 +125,8 @@ export default {
 .qpaepTimeEditWrapper{
     position: fixed;
     background: #f3f3f3;
-    left: 125px;
-    width: 1050px;
+    left: 470px;
+    right: 0;
     height: 30%;
     bottom: 0;
     display: flex;

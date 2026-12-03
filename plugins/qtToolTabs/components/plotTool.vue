@@ -8,7 +8,7 @@
             <div class="point"></div>
         </div>  
         <div class="qtBarContent">
-           <qtPlotControlMenu  :http="http" :baseUrl="baseUrl" :isOver="isOver" :TB="TB"/>
+           <qtPlotControlMenu  :http="http" :baseUrl="baseUrl" :isOver="isOver" :TB="tbInstance"/>
         </div>
         <div class="qtBarCloseBtn" v-html="svgConfig.qtNavTimeClose" @click="close"></div>
         <div class="qtBarFloatingSketchpad" :class="{qtBarFloatingSketchpadShort:['commonPlotList'].includes(floatingSketchpadKey)}" v-show="floatingSketchpadKey">
@@ -28,6 +28,7 @@
 
 <script>
 import svgConfig from '@p/svgConfig'
+import pluginsManager from '@p/js/manager'
 import plotLibraryList from '@pd/drawing/qtPlotLibrary/plotList.vue'
 import qtPlotReplace from "./plotReplace.vue"
 import dataTree from "./dataTree.vue"
@@ -44,10 +45,15 @@ export default {
             isOver:false,
             floatingSketchpadKey:'',
             ExpandBtnShow:true,
+            tbInstance:null,
         }
     },
     created(){
-        this.TB.on('floatingSketchpadKeyChange',e=>{ this.floatingSketchpadKey = e })
+        // 支持独立引用：未传 TB 时兜底取全局 toolbar 单例（addClass 返回的是同一实例，与 qtToolTabs 场景共享事件总线）
+        this.tbInstance = this.TB || pluginsManager.addClass({ CLASS:'toolbar' })
+        this.tbInstance.on('floatingSketchpadKeyChange',e=>{ this.floatingSketchpadKey = e })
+        // 事件为纯推送无重放，emit 早于本组件创建时会永久丢失，这里主动同步一次当前状态
+        this.floatingSketchpadKey = this.tbInstance.floatingSketchpadKey || ''
     },
     methods:{
         headerMouseDown(e){
@@ -116,7 +122,7 @@ export default {
             return elemLeft
         },
         closeBarFloating(){
-              this.TB.setFloatingSketchpadKey('')
+              this.tbInstance.setFloatingSketchpadKey('')
         }
     }
 }

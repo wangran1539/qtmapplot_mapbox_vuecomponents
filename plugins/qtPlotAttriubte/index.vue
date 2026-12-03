@@ -675,19 +675,27 @@ export default {
         })
         sdkLoaded(() => {
             window.mapSDK._selectSet.EventSelectSetChanged.addEventHandler((...param) => {
-                const clickPlot = param[1].objectArray[param[1].objectArray.length-1];
-                if(clickPlot && clickPlot.rtti === 'QTMapObject' && !clickPlot.geometryImmutable){
-                    if(this.MV.userConfigList.situationPlottingSetting.stylePanel === 'Alt+左键点选弹窗'){
-                        if (this.isAltDown) {
-                            this.showPlotAttriubte(clickPlot);
+                // 选择集事件由 SDK 同步派发，回调内抛错会中断后续监听器（表现为多选/框选失效），这里整体兜底
+                try{
+                    const objectArray = param?.[1]?.objectArray || []
+                    const clickPlot = objectArray[objectArray.length-1];
+                    // 后端用户配置可能缺项或为 null，降级为默认「左键点选弹窗」行为
+                    const stylePanel = this.MV?.userConfigList?.situationPlottingSetting?.stylePanel
+                    if(clickPlot && clickPlot.rtti === 'QTMapObject' && !clickPlot.geometryImmutable){
+                        if(stylePanel === 'Alt+左键点选弹窗'){
+                            if (this.isAltDown) {
+                                this.showPlotAttriubte(clickPlot);
+                            }else{
+                                this.closeLabelAttribute();
+                            }
                         }else{
-                            this.closeLabelAttribute();
+                            this.showPlotAttriubte(clickPlot);
                         }
                     }else{
-                        this.showPlotAttriubte(clickPlot);
+                        this.closeLabelAttribute();
                     }
-                }else{
-                    this.closeLabelAttribute();
+                }catch(e){
+                    console.error('[qtPlotAttriubte] 选择集事件处理异常', e)
                 }
             });
         });
