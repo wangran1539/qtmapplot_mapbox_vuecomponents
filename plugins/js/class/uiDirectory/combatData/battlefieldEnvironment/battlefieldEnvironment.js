@@ -217,11 +217,12 @@ class battlefieldEnvironment extends uiBase{
         if(check){
             let urls = null
             if(item.style[0]["$vars"]["url"]["type"] === "urlpath"){
-                urls =`http://${document.location.host}${process.env.VUE_APP_BASE_API}/${url}`
+                // lib 预编译时拿不到 process.env.VUE_APP_BASE_API，改用 configUrl.exportUrl（值为 prod-api，无前导斜杠）
+                urls =`http://${document.location.host}/${configUrl.exportUrl}/${url}`
             }else{
                 urls = item.style[0]["$vars"]["url"]["default"]
             }
-            //const urls =`http://${document.location.host}${process.env.VUE_APP_BASE_API}/${url}`
+            //const urls =`http://${document.location.host}/${configUrl.exportUrl}/${url}`
             config.add({
                 opacity: opacity? opacity : 1,
                 id:match,
@@ -441,11 +442,11 @@ class battlefieldEnvironment extends uiBase{
                     const itemUrl = this.MHMapStyle.style[0]["$vars"]["url"]["default"]
                     let urls = null
                     if(this.MHMapStyle.style[0]["$vars"]["url"]["type"] === "urlpath"){
-                        urls =`http://${document.location.host}${process.env.VUE_APP_BASE_API}/${itemUrl}`
+                        urls =`http://${document.location.host}/${configUrl.exportUrl}/${itemUrl}`
                     }else{
                         urls = this.MHMapStyle.style[0]["$vars"]["url"]["default"]
                     }
-                    //const urls =`http://${document.location.host}${process.env.VUE_APP_BASE_API}/${itemUrl}`
+                    //const urls =`http://${document.location.host}/${configUrl.exportUrl}/${itemUrl}`
                     config.add({
                         id:this.MHMapStyle.id,
                         opacity:  0.8,
